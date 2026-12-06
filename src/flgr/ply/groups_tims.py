@@ -77,6 +77,7 @@ class PlyGroupsTims(Ply):
                             symbol=self.geom_marker["shape"],
                         ),
                         name=group,
+                        showlegend=False,
                     )
                 )
             if self.line_var:
@@ -91,6 +92,7 @@ class PlyGroupsTims(Ply):
                             dash=self.geom_line["shape"],
                         ),
                         name=group,
+                        showlegend=True,
                     )
                 )
             if self.text_var:
@@ -107,6 +109,7 @@ class PlyGroupsTims(Ply):
                         textfont_size=self.geom_textfont["size"],
                         textfont=dict(color=self.geom_textfont["color"]),
                         name=group,
+                        showlegend=False,
                     )
                 )
         fig.update_layout(template="none")
