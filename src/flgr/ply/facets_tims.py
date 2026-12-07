@@ -101,7 +101,7 @@ class PlyFacetsTims(Ply):
                             dash=self.geom_line["shape"],
                         ),
                         name=group,
-                        showlegend=True,
+                        # showlegend=True,  let global settings decide
                     ),
                     row=i,
                     col=1,

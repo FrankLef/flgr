@@ -92,7 +92,7 @@ class PlyGroupsTims(Ply):
                             dash=self.geom_line["shape"],
                         ),
                         name=group,
-                        showlegend=True,
+                        # showlegend=True, let global settings decide
                     )
                 )
             if self.text_var:
