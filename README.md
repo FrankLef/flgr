@@ -8,5 +8,3 @@ experimental](https://img.shields.io/badge/lifecycle-experimental-orange.svg)](h
 ## Introduction
 
 Ephel graphics
-
-TEST
