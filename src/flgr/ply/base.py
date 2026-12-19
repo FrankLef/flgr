@@ -1,6 +1,6 @@
 from typing import Self
-import plotly.graph_objects as go
 
+import plotly.graph_objects as go
 
 # class GeomSpecs(NamedTuple):
 #     color: str | None = None
@@ -15,7 +15,7 @@ class Ply:
 
     def titles(self, title: str, subtitle: str | None = None) -> Self:
         self.fig.update_layout(
-            title=dict(text=title, subtitle=dict(text=subtitle)),
+            title={"text": title, "subtitle": {"text": subtitle}},
         )
         return self
 
