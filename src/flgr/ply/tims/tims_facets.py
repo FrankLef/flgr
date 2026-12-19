@@ -25,8 +25,6 @@ class PlyTimsFacets(Tims):
         )
         for i, group in enumerate(groups, start=1):
             df = data.filter(pl.col(group_var).eq(group))
-            # NOTE: not required anymore with plotly>=7.0
-            # a_color = convert_hex_to_rgba(next(color_cycle))
             a_color = next(color_cycle)
             if self.marker_var:
                 fig.add_trace(
