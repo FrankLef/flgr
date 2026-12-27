@@ -20,10 +20,10 @@ dependencies = [
     "rich>=15.0.0",
     "typer>=0.26.0",
     "duckdb>=1.5.2",
-    "plotly>=7.0.0"
+    "plotly>=7.0.0",
 ]
 # source: https://browniebroke.com/blog/convert-existing-poetry-to-src-layout/
-packages = [{ include = "flgr", from = "src" }]
+# packages = [{ include = "flgr", from = "src" }]
 
 
 [project.urls]

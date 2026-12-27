@@ -1,2 +1,5 @@
-from .tims_facets import PlyTimsFacets as PlyTimsFacets
-from .tims_groups import PlyTimsGroups as PlyTimsGroups
+from .tims_facets import PlyTimsFacets
+from .tims_groups import PlyTimsGroups
+
+
+__all__ = ["PlyTimsFacets", "PlyTimsGroups"]
